@@ -1,30 +1,27 @@
-<p align="center"><samp><b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> </b></samp></p>
-<p align="center"><samp><b> Hey guys! </b></samp></p>
-<p align="center"><h1 align="center"><samp> I am <a>Hendell Costa </a> </samp></h1></p>
-<p align="center"><h4 align="center"><samp> A Front-End Web Developer & A Student</samp></h4></p>
-<br>
+### Hi, I'm Hendell — Application Security & Offensive Security Engineer
 
-<div align="center">
-  <a href="https://github.com/hendellcosta">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hendellcosta&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hendellcosta&layout=compact&langs_count=7&theme=dark"/>
-</div>
-  </a>
-  
-  
-  
+Application Security practitioner with a **Front-End Engineering background**, specializing in web vulnerability research, offensive Python tooling, and code-level remediation across the **OWASP Top 10**. 
 
-<div>
-  
-  
-- 🔭 <samp>I’m currently improving in ReactJS.
-- 😄 <samp>Talk with me via <a href="https://discord.com/users/742275700358381689">Discord</a>
-- 💬 <samp>Ask me about JavaScript.
-</div>
-  
-  <!-- <div><h4><b><samp>Programming Languages</samp></b></h4> --!>
-  <div style="display: inline_block"><br>
-    <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-    <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-<img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  </div>
+Having built modern web applications from the client side, I approach security by tracing how authentication flows, APIs, and browser logic fail under real-world attack scenarios—and writing clean patches to harden them.
+
+- **Core Focus:** Web Application Penetration Testing, Vulnerability Triage, and Secure Code Remediation
+- **Tooling & Stack:** Python (`requests`, `argparse`), Burp Suite, Linux, JavaScript/TypeScript, REST APIs
+- **Certification:** CompTIA Security+ (SY0-701) — *In Progress (2027)*
+- **Location:** Portugal (Open to Summer 2027 & Remote EU Internships)
+
+---
+
+### Featured Security Engineering Projects
+
+| Project | Engineering Scope | Stack |
+| :--- | :--- | :--- |
+| **[Authentication Enumeration & Brute-Force Tool](https://github.com/hendellcosta/auth-enum-bruteforcer)** | CLI utility built to automate username enumeration and credential brute-forcing against vulnerable login endpoints. | `Python`, `requests`, `argparse` |
+| **[Reflected XSS Scanner](https://github.com/hendellcosta/scanner-xss)** | A modular, context-aware web vulnerability scanner built in Python for Application Security testing and DAST automation. | `Python`, `BeautifulSoup`, `requests`, `PyTest` |
+| **[OWASP Top 10 Journal](https://github.com/hendellcosta/owasp-top10-appsec-journal)** | Structured vulnerability research log covering PortSwigger labs: Root Cause, Exploitation PoC, Business Impact, and Code Remediation. | `Burp Suite`, `OWASP Top 10`, `Python` |
+
+---
+
+### Technical Capabilities
+- **Application Security:** OWASP Top 10 Exploitation & Remediation, Authentication/Session Hardening, Manual & Automated Web Testing (Burp Suite)
+- **Security Automation:** Custom CLI Fuzzers & Enumeration Scripts in Python, HTTP/S Traffic Analysis
+- **Web Architecture:** JavaScript/TypeScript, DOM & Browser Security Model, RESTful APIs
